@@ -20,13 +20,9 @@
   - 클라이언트측 CSR, SPA 지원
 
 ### [2. React Router]('https://reactrouter.com/')
+선언적(declarative)/ 데이터(data) / framework 세가지가 있다.
 
 [framework/library](https://reactrouter.com/start/framework/installation)
-
-
-![React Router](./image/image.png)
-![React Router2](./image/image-1.png)
-![React Router3](./image/image-2.png)
 
 1. declarative
 
@@ -235,7 +231,6 @@ const [state, formAction, isPending] = useActionState(fn, initialState, permalin
 - 2. form 컴포넌트의 action Prop이나, 폼 내부 button 컴포넌트의 formAction Prop에 전달할 수 있는 새 액션입니다. 이 액션은 startTransition 내에서 수동으로 호출할 수도 있습니다.
 - 3. 현재 Transition이 대기 중인지 알려주는 isPending 플래그입니다.
 
-![fo](./image/image-3.png)
 ```js
 import { useActionState } from 'react';
 import { action } from './actions.js';
