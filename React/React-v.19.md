@@ -405,6 +405,6 @@ const getUser = cache(async (userId: string) => {
 
 
 Reference :
-- [Youtubu]('https://www.youtube.com/watch?v=gdQzGkW5kps')
-- [React v.19.1]('https://ko.react.dev/versions')
-- [cache]('https://aurorascharff.no/posts/avoiding-server-component-waterfall-fetching-with-react-19-cache/')
+- [Youtubu](https://www.youtube.com/watch?v=gdQzGkW5kps)
+- [React v.19.1](https://ko.react.dev/versions)
+- [cache](https://aurorascharff.no/posts/avoiding-server-component-waterfall-fetching-with-react-19-cache/)
